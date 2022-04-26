@@ -24,9 +24,12 @@ services:
     ports:
       - 9200:9200
       - 9300:9300
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
 volumes:
   postgres_data2:
   redisdata:
+  es-data:
 
 networks:
   my_local:
