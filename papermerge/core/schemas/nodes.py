@@ -15,3 +15,12 @@ class Node(BaseModel):
 
     class Config:
         orm_mode = True
+
+
+class CreateNode(BaseModel):
+    title: str
+    ctype: Literal["folder"]
+    parent_id: UUID | None
+
+    class Config:
+        orm_mode = True
