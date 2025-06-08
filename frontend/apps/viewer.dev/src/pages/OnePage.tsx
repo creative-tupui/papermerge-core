@@ -16,7 +16,6 @@ export default function OnePage() {
         <Checkbox label="Is Loading" onClick={toggleIsLoading} />
       </Group>
       <Page pageNumber={1} imageURL={page_a_md} isLoading={isLoading} />
-      <Page pageNumber={2} imageURL={page_a_md} isLoading={isLoading} />
     </Stack>
   )
 }
