@@ -14,7 +14,7 @@ export default function App() {
     <AppShell
       header={{height: 40}}
       navbar={{
-        width: 180,
+        width: 250,
         breakpoint: "sm"
       }}
       p="md"
