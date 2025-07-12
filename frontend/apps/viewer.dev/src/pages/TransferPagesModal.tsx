@@ -39,6 +39,7 @@ export default function TransferPagesModalContainer() {
 
   return (
     <>
+      <Group>Transfer Pages Modal</Group>
       <Group>
         <Checkbox label="In Progress" onClick={InProgressClicked} />
         <Button onClick={() => setOpened(true)}>Open</Button>
