@@ -8,10 +8,10 @@ import {
   selectAuditLogUsernameFilterValue
 } from "@/features/ui/uiSlice"
 import {usePanelMode} from "@/hooks"
+import {SearchContainer} from "kommon"
 import {useEffect, useState} from "react"
 import {useTranslation} from "react-i18next"
 import OperationFilter from "./OperationFilter"
-import SearchContainer from "./SearchContainer"
 import TableNameFilter from "./TableNameFilter"
 import TimestampFilter from "./TimestampFilter"
 import UserFilter from "./UserFilter"

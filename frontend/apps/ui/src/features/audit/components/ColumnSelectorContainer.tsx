@@ -42,6 +42,7 @@ export default function ColumnSelectorContainer() {
   return (
     <ColumnSelector
       t={t}
+      i18NPrefix="auditLogColumns"
       columns={allColumns}
       onColumnsChange={onColumnChange}
     />
