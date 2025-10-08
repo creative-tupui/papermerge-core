@@ -14,7 +14,7 @@ interface SerializedError {
   code?: string
 }
 
-interface ReturnState {
+export interface ReturnState {
   isError: boolean
   error: FetchBaseQueryError | SerializedError | undefined
   doc: DocumentType | undefined
